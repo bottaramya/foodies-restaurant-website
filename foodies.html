@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie's Restaurant</title>
+    <link rel="stylesheet" href="foodies.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <h2>Foodie's</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <h1>Welcome to Foodie's Restaurant 🍔</h1>
+    <p>Delicious food, cozy place</p>
+    <button onclick="scrollToContact()">Order Now</button>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>We serve fresh and tasty food with love. Our goal is to give the best experience to every customer.</p>
+</section>
+
+<!-- Menu Section -->
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-item">🍕 Pizza - ₹199</div>
+    <div class="menu-item">🍔 Burger - ₹99</div>
+    <div class="menu-item">🍝 Pasta - ₹149</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Local Area, Your City</p> 
+    <p>📞 Phone: 1234567890</p> 
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+        <p id="successMsg" class="success-message"></p>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Foodie's Restaurant</p>
+</footer>
+
+<script src="foodies.js"></script>
+</body>
+</html>
